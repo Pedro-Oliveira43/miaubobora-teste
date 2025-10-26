@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cff47xg8xqn18"
+path="res://.godot/imported/Áudio de Alice Machareth 🐈_⬛.mp3-845f7b83a164845d74cb5fcf5f02340a.mp3str"
+
+[deps]
+
+source_file="res://Áudio de Alice Machareth 🐈_⬛.mp3"
+dest_files=["res://.godot/imported/Áudio de Alice Machareth 🐈_⬛.mp3-845f7b83a164845d74cb5fcf5f02340a.mp3str"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4
